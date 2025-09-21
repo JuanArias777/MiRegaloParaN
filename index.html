@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para N 🌼</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="flower-background"></div>
+
+    <section class="intro" id="intro">
+        <div class="intro-content">
+            <img src="img/ramo.png" alt="Ramo de flores amarillas" class="intro-image">
+            <h1>Para Ti, N 💛</h1>
+            <p>Un detalle que florece con cada pensamiento en ti 🌼</p>
+            <button onclick="scrollToMain()">Entrar</button>
+        </div>
+    </section>
+
+    <main id="principal">
+        <div class="side-banner left-banner"></div>
+        <div class="side-banner right-banner"></div>
+
+        <section class="hero">
+            <div class="hero-container">
+                <h2>🌻 Mis Palabras para Ti 🌻</h2>
+                <img src="img/cute-gif.gif" alt="GIF tierno" class="cute-gif">
+                <div class="carousel">
+                    <p class="poema active">"Tus ojos son la calma donde el mundo se detiene."</p>
+                    <p class="poema">"Eres el sol que pinta de amarillo cada rincón de mi vida."</p>
+                    <p class="poema">"Como las flores buscan la luz, yo siempre te buscaré a ti."</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gift-section">
+            <img src="img/regalo.gif" alt="Caja de regalo" class="gift-box" onclick="openGift()">
+            <p>🎁 Dale clic aquí para abrir tu regalo 🎁</p>
+        </section>
+
+        <div class="modal" id="giftModal">
+            <div class="modal-content">
+                <span class="close-button" onclick="closeGift()">&times;</span>
+                <p class="poema-regalo">
+                    "En cada mirada, encuentro un universo.
+                    En cada sonrisa, mi verso.
+                    No sé qué deparará el destino,
+                    pero sé que junto a ti, mi camino es poesía."
+                </p>
+            </div>
+        </div>
+
+        <section class="quiz-section">
+            <div class="quiz-container">
+                <h2>🌻 Preguntas :3 🌻</h2>
+                
+                <div class="slide" id="slide1">
+                    <p class="question">¿Cuánto te pienso?</p>
+                    <div class="answers">
+                        <button class="answer-button" data-correct="false">Pocas veces</button>
+                        <button class="answer-button" data-correct="true" data-next-slide="slide2">Siempre</button>
+                    </div>
+                    <div class="feedback-message" style="display:none;"></div>
+                </div>
+                
+                <div class="slide" id="slide2" style="display:none;">
+                    <p class="question">¿Cuánto te quiero?</p>
+                    <div class="answers">
+                        <button class="answer-button" data-correct="true" data-next-slide="slide3">Infinito<span class="infinity-symbol">∞</span></button>
+                        <button class="answer-button" data-correct="false">Un poco</button>
+                    </div>
+                    <div class="feedback-message" style="display:none;"></div>
+                </div>
+
+                <div class="slide" id="slide3" style="display:none;">
+                    <p class="question">¿Qué tanto me gustó conocerte?</p>
+                    <div class="answers">
+                        <button class="answer-button" data-correct="false">No mucho</button>
+                        <button class="answer-button" data-correct="true" data-next-slide="final-slide">Lo mejor que me ha pasado este año</button>
+                    </div>
+                    <div class="feedback-message" style="display:none;"></div>
+                </div>
+
+                <div class="slide" id="final-slide" style="display:none;">
+                    <h3 class="final-message">¡Gracias por ser la respuesta a todas mis preguntas!</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="closing">
+            <h2>💛 Siempre Contigo 💛</h2>
+            <p>
+                Como las flores buscan al sol,  
+                yo siempre te buscaré a ti.  
+                Esta página es un reflejo de lo que siento:  
+                eterno, cálido y lleno de vida. 🌼  
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho con 💛 y 🌼 solo para ti, N</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
