@@ -1,20 +1,26 @@
-// La función que activa el botón "Entrar"
+// Función combinada para iniciar la página y la música
+function startPageAndMusic() {
+    const music = document.getElementById('background-music');
+    music.play().catch(error => {
+        console.log("La reproducción automática fue bloqueada:", error);
+    });
+    
+    // Luego, llama a la función para mostrar el contenido de la página
+    scrollToMain();
+}
+
+// La función que activa el botón "Entrar" y muestra el contenido principal
 function scrollToMain() {
     const introSection = document.getElementById("intro");
     const mainSection = document.getElementById("principal");
     const leftBanner = document.querySelector(".left-banner");
     const rightBanner = document.querySelector(".right-banner");
     
-    // Oculta la sección de introducción
     introSection.style.display = 'none';
-    
-    // Muestra la parte principal
     mainSection.style.display = 'block';
 
-    // Permite el scroll en el body
     document.body.classList.add('can-scroll');
 
-    // Muestra los banners laterales usando la nueva clase 'visible'
     leftBanner.classList.add('visible');
     rightBanner.classList.add('visible');
 }
